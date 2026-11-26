@@ -15,6 +15,8 @@ Cada carpeta es una unidad de la materia. Adentro están los ejercicios de esa u
 | `06_Funciones` | Armar bloques de código reutilizables |
 | `07_Datos_Complejos` | Diccionarios, conjuntos (`set`) y tuplas |
 | `08_Manejo_de_Errores` | Atrapar errores con `try` / `except` / `else` / `finally` |
+| `09_Manejo_de_Archivos` | Leer, agregar y guardar datos en archivos de texto |
+| `10_Recursividad` | Funciones que se llaman a sí mismas para resolver problemas matemáticos |
 | `Trabajo_Practico_Integrador` | Sistema de control de inventario para una ferretería (TPI) |
 
 ## 📂 Ejercicios por unidad
@@ -108,6 +110,34 @@ Cuando algo sale mal (por ejemplo, dividir por un texto o pedir un elemento que 
 | 06 | Pide un número y avisa si lo ingresado no es válido |
 | 07 | Igual que el 06, pero deja volver a intentar hasta ingresar un número válido |
 
+### 09 — Manejo de Archivos
+Los datos se pueden guardar en un archivo de texto para que no se pierdan al cerrar el programa. El programa lee el archivo al iniciar, permite agregar productos y guarda los cambios al final.
+
+- `gestion_productos.py` — gestiona el listado de productos guardado en `productos.txt` (una línea por producto: `nombre,precio,cantidad`). Al iniciar, carga los productos; permite agregar nuevos (se agregan al final del archivo), buscar por nombre sin distinguir mayúsculas y, al terminar, guarda la lista completa.
+- `productos.txt` — archivo de datos que usa el programa.
+
+Se ejecuta desde su carpeta, porque el archivo `productos.txt` se busca en el directorio de trabajo:
+
+```bash
+cd 09_Manejo_de_Archivos
+python3 gestion_productos.py
+```
+
+### 10 — Recursividad
+Una función **recursiva** es una función que se llama a sí misma para resolver un problema más chico, hasta llegar a un **caso base** que se resuelve directamente. Cada función tiene su caso base y su caso recursivo marcados con comentarios.
+
+| Ejercicio | Qué hace |
+|---|---|
+| 01 | Factorial de todos los números entre 1 y el ingresado |
+| 02 | Valor de Fibonacci en una posición y la sucesión completa hasta esa posición |
+| 03 | Potencia `n^m` calculada como `n * n^(m-1)` |
+| 04 | Pasa un número decimal a binario (devuelve una cadena de texto) |
+| 05 | `es_palindromo(palabra)`: indica si una palabra se lee igual al revés, sin usar `[::-1]` ni `reversed()` |
+| 06 | Suma de dígitos usando solo `%` y `//`, sin convertir a texto |
+| 07 | Cantidad total de bloques de una pirámide (n + (n-1) + … + 1) |
+| 08 | Cuántas veces aparece un dígito dentro de un número |
+
+### 🧰 Trabajo Práctico Integrador — Sistema de Control de Inventario
 ### 🧰 Trabajo Práctico Integrador — Sistema de Control de Inventario
 Programa de consola que controla el inventario de una ferretería con un menú interactivo. Junta todo lo visto en la materia: listas de diccionarios, funciones repartidas en varios archivos (paquetes), validaciones y manejo de errores con `try` / `except` y `raise`.
 
