@@ -15,4 +15,6 @@ digito_usuario = int(input("Por favor, ingrese un dígito (entre 0 y 9): "))
 while digito_usuario < 0 or digito_usuario > 9:
     digito_usuario = int(input("El dígito debe estar entre 0 y 9. Ingrese nuevamente: "))
 
-print(f"El dígito {digito_usuario} aparece {contar_digito(numero_usuario, digito_usuario)} veces en {numero_usuario}.")
+apariciones = contar_digito(numero_usuario, digito_usuario)
+palabra_veces = "vez" if apariciones == 1 else "veces"
+print(f"El dígito {digito_usuario} aparece {apariciones} {palabra_veces} en {numero_usuario}.")

@@ -11,6 +11,7 @@ Cada carpeta es una unidad de la materia. Adentro están los ejercicios de esa u
 | `01_Estructuras_Secuenciales` | Pedir datos, hacer cuentas y mostrar resultados |
 | `02_Estructuras_Condicionales` | Tomar decisiones con `if` / `elif` / `else` |
 | `03_Estructuras_Repetitivas` | Repetir pasos con `while` y `for` |
+| `04_Trabajo_Colaborativo` | Usar Git y GitHub: crear este repositorio y subir los trabajos |
 | `05_Listas` | Guardar varios datos juntos en listas y tablas |
 | `06_Funciones` | Armar bloques de código reutilizables |
 | `07_Datos_Complejos` | Diccionarios, conjuntos (`set`) y tuplas |
@@ -41,6 +42,11 @@ El programa repite pasos hasta que se cumple algo (por ejemplo, hasta que el usu
 | 3 — Agenda de Turnos con nombres | Carga turnos uno por uno |
 | 4 — La Bóveda | Juego de escape: abrir cerraduras antes de quedarse sin tiempo |
 | 5 — La Arena del Gladiador | Juego de pelea por turnos |
+
+### 04 — Trabajo Colaborativo
+Git guarda el historial de cambios de un proyecto, y GitHub permite subirlo a internet para compartirlo. El trabajo práctico de esta unidad fue **crear este repositorio** con GitHub Desktop y subir los ejercicios de la unidad anterior.
+
+- `README.md` — consigna y resolución del trabajo práctico.
 
 ### 05 — Listas
 Una lista guarda varios datos en una sola variable. Una lista de listas funciona como una tabla (filas y columnas).
@@ -137,7 +143,6 @@ Una función **recursiva** es una función que se llama a sí misma para resolve
 | 07 | Cantidad total de bloques de una pirámide (n + (n-1) + … + 1) |
 | 08 | Cuántas veces aparece un dígito dentro de un número |
 
-### 🧰 Trabajo Práctico Integrador — Sistema de Control de Inventario
 ### 🧰 Trabajo Práctico Integrador — Sistema de Control de Inventario
 Programa de consola que controla el inventario de una ferretería con un menú interactivo. Junta todo lo visto en la materia: listas de diccionarios, funciones repartidas en varios archivos (paquetes), validaciones y manejo de errores con `try` / `except` y `raise`.
 

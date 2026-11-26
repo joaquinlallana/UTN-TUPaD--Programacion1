@@ -10,7 +10,7 @@ print(f"Hola {nombre}!")
 
 #Ejercicio 3
 
-nombre = input("Ingrese su nombrre: ")
+nombre = input("Ingrese su nombre: ")
 apellido = input("Ingrese su apellido: ")
 edad = input("Ingrese su edad: ")
 residencia = input("Ingrese su lugar de residencia: ")
@@ -28,7 +28,7 @@ print(f"El area de la circunferencia es: {area} y su perimetro es de: {perimetro
 #Ejercicio 5
 
 segundos = int(input("Ingrese un tiempo en segundos: "))
-horas = float(segundos // 3600)
+horas = segundos / 3600
 
 print(f"Los segundos ingresados equivalen a {horas} horas.")
 

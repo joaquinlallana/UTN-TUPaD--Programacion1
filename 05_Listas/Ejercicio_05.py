@@ -20,7 +20,7 @@ elif opcion == 2 :
         estudiantes.remove(nombre)
         print("\n ---ESTUDIANTE ELIMINADO CON EXITO--- \n")
     else :
-        print("---ESTUDIANTE NO ENCONTRADOO---")
+        print("---ESTUDIANTE NO ENCONTRADO---")
         print("El nombre ingresado no se encuentra en la lista de estudiantes.")
 
 print("La lista de estudiantes actualizada quedo conformada de la siguiente manera:")

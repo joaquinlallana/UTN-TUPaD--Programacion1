@@ -51,13 +51,13 @@ password = input("Por favor, ingrese su contraseña: ")
 if len(password) >= 8 and len(password) <= 14 :
     print("Ha ingresado la contraseña correcta")
 else :
-        print("Por favor, ingrese una contraseña de entre 8 y 14 caracteres")
+    print("Por favor, ingrese una contraseña de entre 8 y 14 caracteres")
 
 #-----------#
 
 #Ejercicio 6
 
-consumo = int(input("Ingrese, por favor, su consumo mensaul de energia electrica en kilovatios (kWh): "))
+consumo = int(input("Ingrese, por favor, su consumo mensual de energía electrica en kilovatios (kWh): "))
 
 if consumo < 150 :
     print("Consumo bajo")
@@ -74,7 +74,7 @@ elif consumo > 300 :
 
 sentencia = input("Ingrese una frase o palabra: ")
 
-if sentencia[-1] == "a" or sentencia[-1] == "e" or sentencia[-1] == "i" or sentencia[-1] == "o" or sentencia[-1] == "u" :
+if sentencia != "" and (sentencia[-1] == "a" or sentencia[-1] == "e" or sentencia[-1] == "i" or sentencia[-1] == "o" or sentencia[-1] == "u") :
     print(f"{sentencia}!")
 else :
     print(sentencia)
@@ -83,7 +83,7 @@ else :
 
 #Ejercicio 8
 
-nombre = input("Ingrese su nobre: ")
+nombre = input("Ingrese su nombre: ")
 opcion = int(input('Ingrese el número de la opción que desea realizar \n 1. Si quiere su nombre en mayúsculas \n 2. Si quiere su nombre en minúsculas \n 3. Si quiere su nombre con la primera letra en mayúscula \n '))
 if opcion == 1 :
     print(nombre.upper())
@@ -96,12 +96,12 @@ elif opcion == 3 :
 
 #Ejercicio 9
 
-terremoto = float(input("Ingrese la magintud del terremoto en escala de Richter: "))
+terremoto = float(input("Ingrese la magnitud del terremoto en escala de Richter: "))
 
 if terremoto < 3 :
     print("Muy leve (imperceptible)")
 elif terremoto >= 3 and terremoto < 4 :
-    print("Leve (ligeremente perceptible)")
+    print("Leve (ligeramente perceptible)")
 elif terremoto >= 4 and terremoto  < 5 :
     print("Moderado (sentido por personas, pero generalmente no causa daños)")
 elif terremoto >= 5 and terremoto  < 6 :

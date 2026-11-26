@@ -20,7 +20,7 @@ while continuar:
 
     opcion = input("Ingrese la opcion deseada del 1 al 5: ")
 
-    while opcion.isdigit() == False or 1 < int(opcion) > 5:
+    while opcion.isdigit() == False or int(opcion) < 1 or int(opcion) > 5:
         print("La opción ingresada no es válida. Por favor, ingrese una opción válida del 1 al 5.")
         opcion = input("Ingrese la opcion deseada del 1 al 5: ")
 
@@ -29,7 +29,7 @@ while continuar:
     match opcion:
         case 1:
             dia_turno = input("Elige el dia para reservar el turno \n 1) Lunes \n 2) Martes :")
-            while dia_turno.isdigit() == False or int(dia_turno) > 1 and int(dia_turno) > 2:
+            while dia_turno.isdigit() == False or int(dia_turno) < 1 or int(dia_turno) > 2:
                 print("La opción ingresada no es válida. Por favor, ingrese una opción válida del 1 al 2.")
                 dia_turno = input("Elige el dia para reservar el turno \n 1) Lunes \n 2) Martes :")
 
@@ -73,7 +73,7 @@ while continuar:
 
         case 2:
             dia_cancelar = input("Elige el dia para cancelar el turno \n 1) Lunes \n 2) Martes :")
-            while dia_cancelar.isdigit() == False or 1 < int(dia_cancelar) > 2:
+            while dia_cancelar.isdigit() == False or int(dia_cancelar) < 1 or int(dia_cancelar) > 2:
                 print("La opción ingresada no es válida. Por favor, ingrese una opción válida del 1 al 2.")
                 dia_cancelar = input("Elige el dia para cancelar el turno \n 1) Lunes \n 2) Martes :")
 
@@ -112,7 +112,7 @@ while continuar:
 
         case 3:
             dia_ver = input("Elige el dia para ver la agenda \n 1) Lunes \n 2) Martes ")
-            while dia_ver.isdigit() == False or 1 < int(dia_ver) > 2:
+            while dia_ver.isdigit() == False or int(dia_ver) < 1 or int(dia_ver) > 2:
                 print("La opción ingresada no es válida. Por favor, ingrese una opción válida del 1 al 2.")
                 dia_ver = input("Elige el dia para ver la agenda \n 1) Lunes \n 2) Martes ")
 

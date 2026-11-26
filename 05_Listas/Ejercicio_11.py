@@ -11,7 +11,7 @@ while buscado == "" or not buscado.replace(" " , "").isalpha() :
 estudiantes_lower = [nombre.lower() for nombre in estudiantes]
 
 if buscado.lower() in estudiantes_lower :
-    print("> El estudiante buscado se encuntra en la lista !")
+    print("> El estudiante buscado se encuentra en la lista !")
 
     for index , nombre in enumerate(estudiantes) :
         if buscado.lower() == nombre.lower() :

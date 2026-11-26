@@ -1,5 +1,5 @@
 productos = ["Jabon" , "Detergente" , "Shampoo", "Lavandina"]
-dias = ["Domingo","Lunes","Martes", "Mércoles", "Jueves", "Viernes", "Sábado"]
+dias = ["Domingo","Lunes","Martes", "Miércoles", "Jueves", "Viernes", "Sábado"]
 registro_ventas = [[10,2,4,1], [5,3,5,2], [3,1,13,5], [2,10,7,12], [4,5,9,1], [5,12,4,10], [1,4,6,16]]
 registro_total_semana = [0]*7
 registro_total_productos = [0, 0, 0, 0]
